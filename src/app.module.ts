@@ -10,7 +10,6 @@ import { MatchesModule } from './matches/matches.module';
 import { NotificationsModule } from './notifications/notifications.module';
 import { OffersModule } from './offers/offers.module';
 import { ProductsModule } from './products/products.module';
-import { UploadsModule } from './uploads/uploads.module';
 import { UsersModule } from './users/users.module';
 import { JwtAuthGuard } from './common/guards/jwt-auth.guard';
 import { RolesGuard } from './common/guards/roles.guard';
@@ -48,9 +47,7 @@ import { TelegramModule } from './telegram/telegram.module';
     ProductsModule,
     MatchesModule,
     OffersModule,
-    UploadsModule,
     AnalysisModule,
-    RequestsModule,
     RequestsModule,
     BiddingModule,
     PaymentsModule,
