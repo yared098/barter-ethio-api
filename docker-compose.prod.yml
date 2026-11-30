@@ -57,6 +57,8 @@ services:
       CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS must be set}
       MAX_BODY_SIZE: ${MAX_BODY_SIZE:-5mb}
       TRUST_PROXY: ${TRUST_PROXY:-true}
+      APP_DEEP_LINK: ${APP_DEEP_LINK}
+      API_PUBLIC_URL: ${API_PUBLIC_URL}
     ports: !override
       - "127.0.0.1:${API_PORT:-3000}:3000"
     deploy:
